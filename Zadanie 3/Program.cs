@@ -1,4 +1,1 @@
-﻿Random rnd = new Random();
-int wynik = rnd.Next(0, 2);
-string rezultat = wynik == 0 ? "orzeł" : "reszka";
-Console.WriteLine(rezultat);
+﻿Console.WriteLine(new Random().Next(0, 2) == 0 ? "orzeł" : "reszka");
